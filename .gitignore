@@ -43,3 +43,21 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Ignore Node and tool dependencies (seed tools)
+node_modules/
+tools/seed/node_modules/
+
+# Gradle and local files
+.gradle/
+local.properties
+
+# macOS / Windows
+.vscode/
+*.bat
+*.ps1
+
+# SQLite and generated files
+*.db
+*.sqlite
+
