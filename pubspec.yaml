@@ -1,0 +1,36 @@
+name: trend_reel
+description: A TikTok/Instagram Reels style Flutter app using GetX and Firestore.
+publish_to: 'none'
+version: 0.0.1
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  get: ^4.6.5
+  firebase_core: ^2.13.0
+  cloud_firestore: ^4.8.0
+  # Relaxed versions to avoid solver conflicts; run `flutter pub get` and
+  # if specific versions are required we can pin them after resolution.
+  cached_video_player_plus: any
+  video_player: any
+  flutter_cache_manager: any
+  visibility_detector: any
+  url_launcher: ^6.1.7
+  image_picker: ^0.8.7+5
+
+dependency_overrides:
+  # Removed: overriding to a git ref caused `pub get` to fail (missing pubspec at ref).
+  # If you still need a patched `flutter_inappwebview`, either:
+  # - Patch the package in your pub cache (temporary), or
+  # - Fork the plugin, add the fix, and point an override to your fork.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true

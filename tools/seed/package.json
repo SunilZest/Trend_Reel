@@ -1,0 +1,14 @@
+{
+  "name": "trend-reel-seed",
+  "version": "1.0.0",
+  "description": "Firestore seed CLI for Trend Reel",
+  "bin": {
+    "trend-reel-seed": "firestore_seed.js"
+  },
+  "scripts": {
+    "seed": "node firestore_seed.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.0"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "username": "alice",
+    "profileImage": "https://i.pravatar.cc/150?img=1",
+    "videoUrl": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "caption": "Check out this cool trick!",
+    "likes": 120,
+    "comments": 14,
+    "createdAt": "2026-06-01T08:00:00Z"
+  },
+  {
+    "username": "bob",
+    "profileImage": "https://i.pravatar.cc/150?img=2",
+    "videoUrl": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "caption": "Morning vibes #travel",
+    "likes": 340,
+    "comments": 28,
+    "createdAt": "2026-05-30T10:30:00Z"
+  },
+  {
+    "username": "carla",
+    "profileImage": "https://i.pravatar.cc/150?img=3",
+    "videoUrl": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "caption": "Dance challenge!",
+    "likes": 560,
+    "comments": 80,
+    "createdAt": "2026-05-29T16:20:00Z"
+  },
+  {
+    "username": "daniel",
+    "profileImage": "https://i.pravatar.cc/150?img=4",
+    "videoUrl": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "caption": "Quick recipe: 3 steps",
+    "likes": 72,
+    "comments": 5,
+    "createdAt": "2026-05-28T12:00:00Z"
+  },
+  {
+    "username": "emma",
+    "profileImage": "https://i.pravatar.cc/150?img=5",
+    "videoUrl": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "caption": "Nature walk 🌲",
+    "likes": 215,
+    "comments": 32,
+    "createdAt": "2026-05-27T19:45:00Z"
+  },
+  {
+    "username": "frank",
+    "profileImage": "https://i.pravatar.cc/150?img=6",
+    "videoUrl": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4",
+    "caption": "Behind the scenes",
+    "likes": 48,
+    "comments": 2,
+    "createdAt": "2026-05-25T09:15:00Z"
+  }
+]

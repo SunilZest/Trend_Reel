@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "649601129061",
+    "project_id": "trend-reel",
+    "storage_bucket": "trend-reel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649601129061:android:7d7a106f23c154d041848c",
+        "android_client_info": {
+          "package_name": "com.example.trend_reel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcyz8ctRNJmoIJj9sG3mmPSKpKmnt5i7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
